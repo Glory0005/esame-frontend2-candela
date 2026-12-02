@@ -18,7 +18,7 @@ export const getMovieById = async (id: string | undefined) => {
   }
 
   const response = await fetch(
-    "https://api.themoviedb.org/3/movie/${id}?api_key=37c100b6d65d182a0677cf120c2694ff"
+    `https://api.themoviedb.org/3/movie/${id}?api_key=37c100b6d65d182a0677cf120c2694ff`
   );
 
   if (!response.ok) {
